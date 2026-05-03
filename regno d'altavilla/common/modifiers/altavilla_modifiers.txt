@@ -1,0 +1,6 @@
+altavilla_unifier_prestige = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_bureaucracy_mult = 0.10
+	country_influence_mult = 0.10
+	country_authority_add = 50
+}

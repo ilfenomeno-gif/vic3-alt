@@ -1,0 +1,35 @@
+altavilla_is_altavilla_tag = {
+    OR = {
+        tag = ALT
+        tag = ALM
+        tag = AVE
+    }
+}
+altavilla_controls_italy = {
+    owns_entire_state_region = STATE_TUSCANY
+    owns_entire_state_region = STATE_LOMBARDY
+    owns_entire_state_region = STATE_LAZIO
+    owns_entire_state_region = STATE_SICILY
+    owns_entire_state_region = STATE_CAMPANIA
+}
+is_altavillese_nation = {
+    OR = {
+        tag = ALT
+        tag = ALM
+    }
+}
+
+controls_italy_completely = {
+    owns_entire_state_region = STATE_TUSCANY
+    owns_entire_state_region = STATE_LOMBARDY
+    owns_entire_state_region = STATE_LAZIO
+    owns_entire_state_region = STATE_SICILY
+    owns_entire_state_region = STATE_CAMPANIA
+}
+
+is_altavilla_puppet = {
+    is_puppet = yes
+    overlord = {
+        OR = { tag = ALT tag = ALM }
+    }
+}

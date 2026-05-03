@@ -1,0 +1,240 @@
+ALT = {
+	dynamic_country_name = {
+		name = ALT-dynamic-name-monarchy
+		adjective = ALT-dynamic-name-monarchy-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_monarchy } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-constitutional_monarchy
+		adjective = ALT-dynamic-name-constitutional_monarchy-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_constitutional_monarchy } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-empire
+		adjective = ALT-dynamic-name-empire-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_empire } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-theocracy
+		adjective = ALT-dynamic-name-theocracy-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_theocracy } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-corporate
+		adjective = ALT-dynamic-name-corporate-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_corporate_state } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-presidential
+		adjective = ALT-dynamic-name-presidential-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_presidential_republic } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-parlement
+		adjective = ALT-dynamic-name-parlement-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_parliamentary_republic } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-council
+		adjective = ALT-dynamic-name-council-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_council_republic } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-puppet
+		adjective = ALT-dynamic-name-puppet-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { is_puppet = yes } }
+	}
+}
+
+ALM = {
+	dynamic_country_name = {
+		name = ALM-dynamic-name-monarchy
+		adjective = ALM-dynamic-name-monarchy-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_monarchy } }
+	}
+	dynamic_country_name = {
+		name = ALM-dynamic-name-constitutional_monarchy
+		adjective = ALM-dynamic-name-constitutional_monarchy-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_constitutional_monarchy } }
+	}
+	dynamic_country_name = {
+		name = ALM-dynamic-name-empire
+		adjective = ALM-dynamic-name-empire-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_empire } }
+	}
+	dynamic_country_name = {
+		name = ALM-dynamic-name-theocracy
+		adjective = ALM-dynamic-name-theocracy-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_theocracy } }
+	}
+	dynamic_country_name = {
+		name = ALM-dynamic-name-presidential
+		adjective = ALM-dynamic-name-presidential-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_presidential_republic } }
+	}
+	dynamic_country_name = {
+		name = ALM-dynamic-name-parlement
+		adjective = ALM-dynamic-name-parlement-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_parliamentary_republic } }
+	}
+	dynamic_country_name = {
+		name = ALM-dynamic-name-council
+		adjective = ALM-dynamic-name-council-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_council_republic } }
+	}
+	dynamic_country_name = {
+		name = ALM-dynamic-name-puppet
+		adjective = ALM-dynamic-name-puppet-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { is_puppet = yes } }
+	}
+}
+
+AVE = {
+	dynamic_country_name = {
+		name = AVE-dynamic-name-monarchy
+		adjective = AVE-dynamic-name-monarchy-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_monarchy } }
+	}
+	dynamic_country_name = {
+		name = AVE-dynamic-name-republic
+		adjective = AVE-dynamic-name-republic-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_presidential_republic } }
+	}
+	dynamic_country_name = {
+		name = AVE-dynamic-name-parliamentary
+		adjective = AVE-dynamic-name-parliamentary-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_parliamentary_republic } }
+	}
+	dynamic_country_name = {
+		name = AVE-dynamic-name-council
+		adjective = AVE-dynamic-name-council-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_council_republic } }
+	}
+	dynamic_country_name = {
+		name = AVE-dynamic-name-theocracy
+		adjective = AVE-dynamic-name-theocracy-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_theocracy } }
+	}
+}
+		adjective = ALM-dynamic-name-parlement-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_parliamentary_republic } }
+	}
+	dynamic_country_name = {
+		name = ALM-dynamic-name-council
+		adjective = ALM-dynamic-name-council-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_council_republic } }
+	}
+	dynamic_country_name = {
+		name = ALM-dynamic-name-puppet
+		adjective = ALM-dynamic-name-puppet-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { is_puppet = yes } }
+	}
+}
+ALT = {
+	dynamic_country_name = {
+		name = ALT-dynamic-name-monarchy
+		adjective = ALT-dynamic-name-monarchy-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_monarchy } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-constitutional_monarchy
+		adjective = ALT-dynamic-name-constitutional_monarchy-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_constitutional_monarchy } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-empire
+		adjective = ALT-dynamic-name-empire-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_empire } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-theocracy
+		adjective = ALT-dynamic-name-theocracy-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_theocracy } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-presidential
+		adjective = ALT-dynamic-name-presidential-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_presidential_republic } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-parlement
+		adjective = ALT-dynamic-name-parlement-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_parliamentary_republic } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-council
+		adjective = ALT-dynamic-name-council-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { has_law = law_type:law_council_republic } }
+	}
+	dynamic_country_name = {
+		name = ALT-dynamic-name-puppet
+		adjective = ALT-dynamic-name-puppet-adj
+		is_main_tag_only = yes
+		priority = 0
+		trigger = { scope:actor = { is_puppet = yes } }
+	}
+}

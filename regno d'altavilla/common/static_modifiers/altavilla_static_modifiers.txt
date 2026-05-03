@@ -1,0 +1,92 @@
+# Modificatori Altavilla
+altavilla_unified_crown_modifier = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
+	country_legitimacy_add = 10
+	country_authority_mult = 0.10
+}
+altavilla_imperial_authority = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
+	country_prestige_mult = 0.20
+	country_legitimacy_add = 15
+}
+altavilla_crusader_blessing = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	interest_group_ig_devout_pol_str_mult = 0.15
+	country_radicals_mult = -0.05
+}
+altavilla_imperial_glory = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
+	country_prestige_mult = 0.30
+	country_authority_mult = 0.20
+	country_legitimacy_add = 10
+}
+
+altavilla_crusader_zeal = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	interest_group_ig_devout_pol_str_mult = 0.30
+	country_influence_mult = 0.10
+	country_radicals_mult = -0.10
+}
+
+altavilla_norman_legacy = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
+	country_military_technology_cost_mult = -0.10
+	unit_morale_damage_mult = 0.10
+	country_prestige_add = 15
+}
+
+altavilla_golden_age = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_prestige_mult = 0.20
+	state_migration_pull_mult = 0.20
+	state_birth_rate_mult = 0.10
+	country_influence_mult = 0.10
+}
+altavilla_crusade_heritage = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_prestige_add = 30
+	interest_group_ig_devout_pol_str_mult = 0.25
+	interest_group_ig_devout_pop_attraction_mult = 0.15
+	country_authority_mult = 0.10
+}
+
+altavilla_tuscan_revanchism = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
+	country_infamy_decay_mult = 0.25
+	unit_morale_damage_mult = 0.15
+	unit_morale_loss_mult = -0.10
+}
+
+altavilla_return_of_the_doge = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
+	country_prestige_mult = 0.20
+	country_authority_mult = 0.15
+	interest_group_ig_landowners_pol_str_mult = 0.20
+}
+
+altavilla_heir_of_jerusalem = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_prestige_mult = 0.30
+	interest_group_ig_devout_pol_str_mult = 0.30
+	country_influence_mult = 0.15
+}
+
+altavilla_steel_of_pisa = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
+	building_group_bg_heavy_industry_throughput_add = 0.20
+	building_group_bg_extraction_throughput_add = 0.15
+	state_construction_mult = 0.15
+}
+
+altavilla_unification_boom = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
+	country_prestige_add = 20
+	state_migration_pull_mult = 0.15
+	state_birth_rate_mult = 0.10
+}
+
+altavilla_industrialists_bonus = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
+	interest_group_pol_str_mult = 0.15
+	interest_group_approval_add = 2
+}

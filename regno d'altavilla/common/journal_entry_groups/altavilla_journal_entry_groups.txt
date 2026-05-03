@@ -1,0 +1,7 @@
+# Journal Entry Groups Altavilla
+je_group_altavilla = {
+	icon = "gfx/interface/icons/event_icons/event_industry.dds"
+	color = { 0.8 0.7 0.2 }
+	name = je_group_altavilla
+}
+# Placeholder: copia e adatta journal entry groups da mod di riferimento se necessario

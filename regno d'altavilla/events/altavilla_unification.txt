@@ -1,0 +1,37 @@
+namespace = altavilla_unification
+
+altavilla_unification.1 = {
+	type = country_event
+	placement = ROOT
+	title = altavilla_unification.1.t
+	desc = altavilla_unification.1.d
+	flavor = altavilla_unification.1.f
+	event_image = {
+		video = "votp_garibaldi"
+	}
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+	duration = 3
+	trigger = {
+		has_primary_culture = cu:altavillese
+	}
+	immediate = {
+		ruler.interest_group = {
+			save_scope_as = ruler_ig_scope
+		}
+	}
+	option = {
+		name = altavilla_unification.1.a
+		default_option = yes
+		add_loyalists = {
+			value = 0.15
+			culture = altavillese
+		}
+		add_modifier = {
+			name = altavilla_unifier_prestige
+			days = 1825
+		}
+		set_variable = { name = altavilla_event_triggered value = 1 }
+		set_variable = { name = altavilla_unification_chain_1_done value = 1 }
+	}
+}

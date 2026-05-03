@@ -1,0 +1,13 @@
+je_altavilla_culture_fusion = {
+	icon = "gfx/interface/icons/event_icons/event_industry.dds"
+	group = je_group_technology
+	days = 1825
+	complete = {
+		always = yes
+	}
+	on_complete = {
+		change_primary_culture = cu:altavillese
+	}
+	inheritable = no
+	weight = 5000
+}

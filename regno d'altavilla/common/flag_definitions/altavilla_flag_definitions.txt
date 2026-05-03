@@ -1,0 +1,92 @@
+ALT = {
+	flag_definition = {
+		coa = ALT-Flag-Monarchy
+		subject_canton = ALT-Flag-Monarchy
+		priority = 1000
+		allow_overlord_canton = yes
+		trigger = { coa_def_monarchy_flag_trigger = yes }
+	}
+	flag_definition = {
+		coa = ALT-Flag-Republic
+		subject_canton = ALT-Flag-Republic
+		priority = 1000
+		allow_overlord_canton = yes
+		trigger = { coa_def_republic_flag_trigger = yes }
+	}
+	flag_definition = {
+		coa = ALT-Flag-Council
+		subject_canton = ALT-Flag-Council
+		priority = 1000
+		allow_overlord_canton = yes
+		trigger = { coa_def_communist_flag_trigger = yes }
+	}
+	flag_definition = {
+		coa = ALT-Flag-Theocracy
+		subject_canton = ALT-Flag-Theocracy
+		priority = 1000
+		allow_overlord_canton = yes
+		trigger = { coa_def_theocracy_flag_trigger = yes }
+	}
+}
+
+ALM = {
+	flag_definition = {
+		coa = ALM-Flag-Monarchy
+		subject_canton = ALM-Flag-Monarchy
+		priority = 1000
+		allow_overlord_canton = yes
+		trigger = { coa_def_monarchy_flag_trigger = yes }
+	}
+	flag_definition = {
+		coa = ALM-Flag-Republic
+		subject_canton = ALM-Flag-Republic
+		priority = 1000
+		allow_overlord_canton = yes
+		trigger = { coa_def_republic_flag_trigger = yes }
+	}
+	flag_definition = {
+		coa = ALM-Flag-Council
+		subject_canton = ALM-Flag-Council
+		priority = 1000
+		allow_overlord_canton = yes
+		trigger = { coa_def_communist_flag_trigger = yes }
+	}
+	flag_definition = {
+		coa = ALM-Flag-Theocracy
+		subject_canton = ALM-Flag-Theocracy
+		priority = 1000
+		allow_overlord_canton = yes
+		trigger = { coa_def_theocracy_flag_trigger = yes }
+	}
+}
+
+AVE = {
+	flag_definition = {
+		coa = AVE-Flag-Monarchy
+		subject_canton = AVE-Flag-Monarchy
+		priority = 1000
+		allow_overlord_canton = yes
+		trigger = { coa_def_monarchy_flag_trigger = yes }
+	}
+	flag_definition = {
+		coa = AVE-Flag-Republic
+		subject_canton = AVE-Flag-Republic
+		priority = 1000
+		allow_overlord_canton = yes
+		trigger = { coa_def_republic_flag_trigger = yes }
+	}
+	flag_definition = {
+		coa = AVE-Flag-Council
+		subject_canton = AVE-Flag-Council
+		priority = 1000
+		allow_overlord_canton = yes
+		trigger = { coa_def_communist_flag_trigger = yes }
+	}
+	flag_definition = {
+		coa = AVE-Flag-Theocracy
+		subject_canton = AVE-Flag-Theocracy
+		priority = 1000
+		allow_overlord_canton = yes
+		trigger = { coa_def_theocracy_flag_trigger = yes }
+	}
+}
