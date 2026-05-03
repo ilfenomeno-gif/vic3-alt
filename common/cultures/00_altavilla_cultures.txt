@@ -1,0 +1,7 @@
+altavillese= {
+	color= rgb{ 204 51 51 } # cambiato da un colore esistente
+	religion = catholic
+	heritage = latin # vanilla heritage
+	language = language_italian
+	traditions = { }
+}

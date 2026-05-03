@@ -1,0 +1,11 @@
+# Esempio metodo di produzione custom
+pm_citrus_farming = {
+    building = building_plantation
+    produces = {
+        altavilla_citrus = 20
+    }
+    input_goods = {
+        grain = 10
+    }
+    required_technology = tech_citrus_farming
+}

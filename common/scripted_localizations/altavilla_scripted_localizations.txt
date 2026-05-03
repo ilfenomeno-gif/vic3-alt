@@ -1,0 +1,5 @@
+# Scripted localization custom Altavilla (template)
+altavilla_dynasty_name = {
+    trigger = { tag = AVE }
+    localization = "Casa d'Altavilla"
+}

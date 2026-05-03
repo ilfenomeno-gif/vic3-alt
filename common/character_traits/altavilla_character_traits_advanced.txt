@@ -1,0 +1,9 @@
+# Character trait avanzato Altavilla (template)
+altavilla_diplomat = {
+    icon = "gfx/interface/icons/character_traits/trait_diplomat.dds"
+    description = "Diplomatico di spicco della dinastia Altavilla."
+    effects = {
+        country_influence_mult = 0.08
+        country_relations_gain_mult = 0.05
+    }
+}

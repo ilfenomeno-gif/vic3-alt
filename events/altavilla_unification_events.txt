@@ -1,0 +1,78 @@
+namespace = altavilla_unification_chain
+
+# Evento 1: Il Destino Normanno
+altavilla_unification_chain.1 = {
+    type = country_event
+    placement = ROOT
+    title = altavilla_unification_chain.1.t
+    desc = altavilla_unification_chain.1.d
+    icon = "gfx/interface/icons/event_icons/event_industry.dds"
+    is_triggered_only = yes
+    trigger = {
+        owns_entire_state_region = STATE_TUSCANY
+        owns_entire_state_region = STATE_CAMPANIA
+    }
+    option = {
+        name = altavilla_unification_chain.1.a
+        add_journal_entry = { type = je_altavilla_unify_north }
+        set_variable = { name = altavilla_unification_chain_1_done value = 1 }
+        trigger_event = altavilla_unification_chain.2
+    }
+    option = {
+        name = altavilla_unification_chain.1.b
+        add_modifier = { name = altavilla_storico days = 365 }
+    }
+}
+
+# Evento 2: La Corona delle Due Sicilie
+altavilla_unification_chain.2 = {
+    type = country_event
+    placement = ROOT
+    title = altavilla_unification_chain.2.t
+    desc = altavilla_unification_chain.2.d
+    icon = "gfx/interface/icons/event_icons/event_industry.dds"
+    is_triggered_only = yes
+    trigger = {
+        owns_entire_state_region = STATE_SICILY
+        has_variable = altavilla_unification_chain_1_done
+    }
+    option = {
+        name = altavilla_unification_chain.2.a
+        add_modifier = { name = altavilla_norman_legacy days = 1825 }
+        trigger_event = altavilla_unification_chain.3
+    }
+}
+
+# Evento 3: Il Sogno Crociato
+altavilla_unification_chain.3 = {
+    type = country_event
+    placement = ROOT
+    title = altavilla_unification_chain.3.t
+    desc = altavilla_unification_chain.3.d
+    icon = "gfx/interface/icons/event_icons/event_industry.dds"
+    is_triggered_only = yes
+    trigger = {
+        owns_entire_state_region = STATE_TRANSJORDAN # Sostituito STATE_PALESTINE con uno vanilla
+    }
+    option = {
+        name = altavilla_unification_chain.3.a
+        add_modifier = { name = altavilla_crusader_zeal days = 1825 }
+        trigger_event = altavilla_unification_chain.4
+    }
+}
+
+# Evento 4: L'Età dell'Oro
+altavilla_unification_chain.4 = {
+    type = country_event
+    placement = ROOT
+    title = altavilla_unification_chain.4.t
+    desc = altavilla_unification_chain.4.d
+    icon = "gfx/interface/icons/event_icons/event_industry.dds"
+    trigger = {
+        has_variable = altavilla_imperial_proclaimed
+    }
+    option = {
+        name = altavilla_unification_chain.4.a
+        add_modifier = { name = altavilla_golden_age days = 3650 }
+    }
+}

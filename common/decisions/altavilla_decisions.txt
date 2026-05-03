@@ -1,0 +1,60 @@
+# Decisione custom Altavilla (template)
+altavilla_proclaim_empire_template = {
+    icon = "gfx/interface/icons/decisions/decision_crown.dds"
+    visible = {
+        has_country_flag = altavilla_unify_north_south
+    }
+    cost = {
+        authority = 100
+    }
+    effect = {
+        add_modifier = { name = altavilla_imperial_glory days = 1825 }
+        trigger_event = altavilla_imperial.1
+    }
+    ai_chance = {
+        base = 10
+    }
+}
+altavilla_proclaim_empire_decision = {
+    icon = "gfx/interface/icons/decision_icons/decisions_empire.dds"
+    visible = {
+        has_country_flag = altavilla_unify_north_south
+        NOT = { has_country_flag = altavilla_empire_proclaimed }
+    }
+    cost = 100
+    ai_chance = { base = 0 }
+    effect = {
+        set_country_flag = altavilla_empire_proclaimed
+        add_journal_entry = je_altavilla_imperial_crown
+        change_tag = AVE
+        # Qui andrebbe gestita la fusione/annessione di ALT/ALM
+    }
+}
+
+altavilla_claim_jerusalem_decision = {
+    icon = "gfx/interface/icons/decision_icons/decisions_crusade.dds"
+    visible = {
+        has_country_flag = altavilla_empire_proclaimed
+        NOT = { has_country_flag = altavilla_jerusalem_claimed }
+    }
+    cost = 75
+    ai_chance = { base = 0 }
+    effect = {
+        set_country_flag = altavilla_jerusalem_claimed
+        add_journal_entry = je_altavilla_crusade_legacy
+    }
+}
+
+altavilla_integrate_culture_decision = {
+    icon = "gfx/interface/icons/decision_icons/decisions_culture.dds"
+    visible = {
+        has_country_flag = altavilla_empire_proclaimed
+        NOT = { has_country_flag = altavilla_culture_fused }
+    }
+    cost = 50
+    ai_chance = { base = 0 }
+    effect = {
+        set_country_flag = altavilla_culture_fused
+        add_journal_entry = je_altavilla_culture_fusion
+    }
+}

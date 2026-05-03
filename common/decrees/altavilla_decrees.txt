@@ -1,0 +1,10 @@
+# Decreto custom Altavilla
+altavilla_agricultural_push = {
+	icon = "gfx/interface/icons/decrees/decree_agriculture.dds"
+	effect = {
+		add_modifier = { name = altavilla_citrus_plantation_bonus days = 365 }
+	}
+	ai_chance = {
+		base = 5
+	}
+}

@@ -1,0 +1,5 @@
+# Scripted trigger avanzato Altavilla (template)
+altavilla_controls_south = {
+    owns_entire_state_region = STATE_SICILY
+    owns_entire_state_region = STATE_CAMPANIA
+}

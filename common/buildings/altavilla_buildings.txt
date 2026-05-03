@@ -1,0 +1,19 @@
+# Esempio edificio agricolo Altavilla
+building_citrus_plantation = {
+	texture = "gfx/interface/icons/buildings/building_plantation.dds"
+	construction_cost = {
+		wood = 50
+		tools = 30
+		iron = 10
+	}
+	required_technologies = { tech_citrus_farming }
+	production_methods = {
+		pm_citrus_farming
+	}
+	max_level = 10
+	category = agriculture
+	group = plantation
+	state_modifiers = {
+		throughput = 0.05
+	}
+}

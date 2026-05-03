@@ -1,0 +1,19 @@
+# Scripted button custom Altavilla (template)
+altavilla_unify_button = {
+	icon = "gfx/interface/icons/buttons/button_unify.dds"
+	trigger = {
+		has_country_flag = altavilla_unify_north_south
+	}
+	effect = {
+		trigger_event = altavilla_unification.1
+	}
+}
+altavilla_debug_button = {
+	name = "altavilla_debug_button"
+	desc = "Debug: Attiva evento catena unificazione"
+	visible = { always = yes }
+	possible = { always = yes }
+	effect = {
+		trigger_event = { id = altavilla_unification_chain.1 }
+	}
+}

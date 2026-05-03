@@ -1,0 +1,9 @@
+# Company type avanzata Altavilla (template)
+altavilla_industrial_consortium = {
+    icon = "gfx/interface/icons/company_types/company_industry.dds"
+    description = "Consorzio industriale altavillese."
+    effects = {
+        building_output_tools_add = 10
+        country_trade_route_capacity_add = 1
+    }
+}

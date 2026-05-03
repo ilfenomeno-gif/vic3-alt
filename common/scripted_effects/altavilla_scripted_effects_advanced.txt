@@ -1,0 +1,5 @@
+# Scripted effect avanzato Altavilla (template)
+altavilla_trigger_chain = {
+    trigger_event = altavilla_unification_chain.1
+    trigger_event = altavilla_unification_chain.2
+}

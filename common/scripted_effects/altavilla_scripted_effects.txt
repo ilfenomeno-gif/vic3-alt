@@ -1,0 +1,5 @@
+# Scripted effect custom Altavilla (template)
+altavilla_grant_title = {
+    add_modifier = { name = altavilla_unified_crown_modifier days = 365 }
+    set_country_flag = altavilla_title_granted
+}

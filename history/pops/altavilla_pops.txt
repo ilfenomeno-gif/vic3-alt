@@ -1,0 +1,15 @@
+# Esempio popolazioni altavillesi (Palermo)
+STATE_SICILY = {
+	pop = {
+		culture = cu:altavillese
+		religion = catholic
+		size = 10000
+		type = laborers
+	}
+	pop = {
+		culture = cu:altavillese
+		religion = catholic
+		size = 5000
+		type = farmers
+	}
+}

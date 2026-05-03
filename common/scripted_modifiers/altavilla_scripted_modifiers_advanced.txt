@@ -1,0 +1,5 @@
+# Scripted modifier avanzato Altavilla (template)
+altavilla_legacy_bonus = {
+    country_prestige_mult = 0.10
+    country_authority_add = 10
+}

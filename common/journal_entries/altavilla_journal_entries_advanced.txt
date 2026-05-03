@@ -1,0 +1,18 @@
+# Journal Entry avanzato Altavilla (template)
+je_altavilla_industrialization = {
+    icon = "gfx/interface/icons/event_icons/event_industry.dds"
+    group = je_group_altavilla
+    days = 3650
+    trigger = {
+        has_primary_culture = cu:altavillese
+        has_technology = tech_railways
+        owns_building = building_steel_mill
+    }
+    complete = {
+        owns_building = building_motor_industry
+    }
+    on_complete = {
+        add_modifier = { name = altavilla_industrialization_bonus days = 1825 }
+    }
+    weight = 4000
+}

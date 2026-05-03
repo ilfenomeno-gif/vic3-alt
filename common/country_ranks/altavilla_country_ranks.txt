@@ -1,0 +1,7 @@
+# Country rank custom Altavilla (template)
+altavilla_empire_rank = {
+    tier = empire
+    color = { 180 25 25 }
+    prestige = 100
+    description = "Impero Altavilla."
+}

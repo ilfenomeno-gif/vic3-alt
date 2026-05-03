@@ -1,0 +1,23 @@
+ALT = {
+	states = {
+		STATE_PIEDMONT STATE_LOMBARDY STATE_VENETIA STATE_TUSCANY STATE_LAZIO STATE_EMILIA STATE_ROMAGNA STATE_UMBRIA
+	}
+	required_states_fraction = 1.00
+	ai_will_do = { always = no }
+	possible = {
+		NOT = { exists = c:ALT }
+		is_ai = no
+	}
+}
+
+ALM = {
+	states = {
+		STATE_CAMPANIA STATE_APULIA STATE_CALABRIA STATE_SICILY STATE_SARDINIA
+	}
+	required_states_fraction = 1.00
+	ai_will_do = { always = no }
+	possible = {
+		NOT = { exists = c:ALM }
+		is_ai = no
+	}
+}

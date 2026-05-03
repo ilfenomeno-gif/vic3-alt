@@ -1,0 +1,31 @@
+AVE = {
+	#Impero d'Altavilla
+	color = { 180 25 25 }
+	country_type = recognized
+	tier = empire
+	cultures = {
+		altavillese
+	}
+	capital = STATE_CAMPANIA
+}
+ALT = {
+	#Altavilla Nord
+	color = { 204 51 51 }
+	country_type = recognized
+	tier = kingdom
+	cultures = {
+		altavillese
+	}
+	capital = STATE_TUSCANY
+}
+
+ALM = {
+	#Altavilla Sud
+	color = { 180 80 40 }
+	country_type = recognized
+	tier = kingdom
+	cultures = {
+		altavillese
+	}
+	capital = STATE_CAMPANIA
+}

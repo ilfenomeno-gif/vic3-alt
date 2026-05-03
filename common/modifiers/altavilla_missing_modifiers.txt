@@ -1,0 +1,17 @@
+# Modificatori placeholder per eventi e laws
+altavilla_agrarian_reform_bonus = {
+    country_agriculture_throughput_mult = 0.10
+    country_pop_approval_mult = 0.05
+}
+altavilla_norman_legacy = {
+    country_legitimacy_add = 20
+    country_prestige_add = 50
+}
+altavilla_crusader_zeal = {
+    country_military_formation_experience_gain_mult = 0.10
+    country_morale_mult = 0.05
+}
+altavilla_imperial_glory = {
+    country_authority_add = 25
+    country_influence_mult = 0.05
+}

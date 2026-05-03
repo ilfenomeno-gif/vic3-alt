@@ -1,0 +1,5 @@
+# Scripted localization avanzata Altavilla (template)
+altavilla_king_title = {
+    trigger = { tag = ALT }
+    localization = "Re di Altavilla"
+}

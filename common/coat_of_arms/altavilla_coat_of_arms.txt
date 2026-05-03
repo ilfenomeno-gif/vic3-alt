@@ -1,0 +1,225 @@
+# Coat of arms custom Altavilla (template)
+altavilla_empire_coa = {
+	pattern = "pattern_eagle.dds"
+	colors = { red gold white }
+	description = "Stemma dell'Impero Altavilla."
+}
+# --- Regno d'Altavilla (Nord) ---
+ALT-Flag-Monarchy = {
+	pattern = "pattern_vertical_3.tga"
+	color1 = rgb{ 165 42 42 }
+	color2 = rgb{ 240 235 220 }
+	color3 = rgb{ 0 105 70 }
+	colored_emblem = {
+		texture = "ce_shield_old.dds"
+		color1 = "gold"
+		color2 = "white"
+		instance = { scale = { 0.75 0.75 } position = { 0.5 0.55 } }
+	}
+	colored_emblem = {
+		texture = "ce_eagle.dds"
+		color1 = "black"
+		instance = { scale = { 0.55 0.55 } position = { 0.5 0.52 } }
+	}
+	colored_emblem = {
+		texture = "ce_crown.dds"
+		color1 = "gold"
+		color2 = "gold"
+		instance = { scale = { 0.25 0.25 } position = { 0.5 0.23 } }
+	}
+}
+ALT-Flag-Republic = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb{ 240 235 220 }
+	colored_emblem = {
+		texture = "ce_eagle.dds"
+		color1 = rgb{ 165 42 42 }
+		instance = { scale = { 0.7 0.7 } position = { 0.5 0.55 } }
+	}
+	colored_emblem = {
+		texture = "ce_wreath_thin.dds"
+		color1 = "gold"
+		instance = { scale = { 0.9 0.9 } position = { 0.5 0.55 } }
+	}
+}
+ALT-Flag-Council = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	colored_emblem = {
+		texture = "ce_eagle.dds"
+		color1 = "yellow"
+		instance = { scale = { 0.6 0.6 } position = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_hammer_and_sickle.dds"
+		color1 = "yellow"
+		instance = { scale = { 0.35 0.35 } position = { 0.25 0.2 } }
+	}
+	colored_emblem = {
+		texture = "ce_hammer_and_sickle.dds"
+		color1 = "yellow"
+		instance = { scale = { 0.35 0.35 } position = { 0.75 0.2 } }
+	}
+}
+ALT-Flag-Theocracy = {
+	pattern = "pattern_solid.tga"
+	color1 = "white"
+	colored_emblem = {
+		texture = "ce_christian_cross.dds"
+		color1 = "red"
+		instance = { scale = { 0.8 0.8 } position = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_eagle.dds"
+		color1 = "black"
+		instance = { scale = { 0.5 0.5 } position = { 0.5 0.35 } }
+	}
+}
+
+# --- Regno delle Due Sicilie d'Altavilla (Sud) ---
+ALM-Flag-Monarchy = {
+	pattern = "pattern_vertical_3.tga"
+	color1 = rgb{ 165 42 42 }
+	color2 = rgb{ 240 235 220 }
+	color3 = rgb{ 0 105 70 }
+	colored_emblem = {
+		texture = "ce_shield_old.dds"
+		color1 = "gold"
+		color2 = "white"
+		instance = { scale = { 0.75 0.75 } position = { 0.5 0.55 } }
+	}
+	colored_emblem = {
+		texture = "ce_eagle.dds"
+		color1 = "black"
+		instance = { scale = { 0.55 0.55 } position = { 0.5 0.52 } }
+	}
+	colored_emblem = {
+		texture = "ce_trinacria.dds"
+		color1 = "gold"
+		instance = { scale = { 0.25 0.25 } position = { 0.5 0.23 } }
+	}
+}
+ALM-Flag-Republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	colored_emblem = {
+		texture = "ce_trinacria.dds"
+		color1 = "yellow"
+		instance = { scale = { 0.8 0.8 } position = { 0.5 0.5 } }
+	}
+}
+ALM-Flag-Council = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	colored_emblem = {
+		texture = "ce_trinacria.dds"
+		color1 = "yellow"
+		instance = { scale = { 0.7 0.7 } position = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_hammer_and_sickle.dds"
+		color1 = "yellow"
+		instance = { scale = { 0.35 0.35 } position = { 0.25 0.2 } }
+	}
+}
+ALM-Flag-Theocracy = {
+	pattern = "pattern_solid.tga"
+	color1 = "white"
+	colored_emblem = {
+		texture = "ce_christian_cross.dds"
+		color1 = "red"
+		instance = { scale = { 0.8 0.8 } position = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_trinacria.dds"
+		color1 = "black"
+		instance = { scale = { 0.5 0.5 } position = { 0.5 0.35 } }
+	}
+}
+
+# --- Impero d'Altavilla (Unificato) ---
+AVE-Flag-Monarchy = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb{ 180 25 25 }
+	colored_emblem = {
+		texture = "ce_eagle_double_headed.dds"
+		color1 = "gold"
+		instance = { scale = { 0.8 0.8 } position = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_crown.dds"
+		color1 = "gold"
+		instance = { scale = { 0.3 0.3 } position = { 0.5 0.2 } }
+	}
+	colored_emblem = {
+		texture = "ce_christian_cross.dds"
+		color1 = "white"
+		instance = { scale = { 0.15 0.15 } position = { 0.5 0.75 } }
+	}
+}
+AVE-Flag-Republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "white"
+	colored_emblem = {
+		texture = "ce_eagle_double_headed.dds"
+		color1 = rgb{ 180 25 25 }
+		instance = { scale = { 0.7 0.7 } position = { 0.5 0.55 } }
+	}
+	colored_emblem = {
+		texture = "ce_wreath_thin.dds"
+		color1 = "gold"
+		instance = { scale = { 0.85 0.85 } position = { 0.5 0.55 } }
+	}
+}
+AVE-Flag-Council = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	colored_emblem = {
+		texture = "ce_eagle_double_headed.dds"
+		color1 = "yellow"
+		instance = { scale = { 0.6 0.6 } position = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_hammer_sickle_star_wreath.dds"
+		color1 = "yellow"
+		instance = { scale = { 0.5 0.5 } position = { 0.5 0.5 } }
+	}
+}
+AVE-Flag-Theocracy = {
+	pattern = "pattern_solid.tga"
+	color1 = "white"
+	colored_emblem = {
+		texture = "ce_christian_cross.dds"
+		color1 = "red"
+		instance = { scale = { 0.9 0.9 } position = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_eagle_double_headed.dds"
+		color1 = "black"
+		instance = { scale = { 0.5 0.5 } position = { 0.5 0.35 } }
+	}
+}
+ALT = { # Regno d'Altavilla
+	pattern = "pattern_vertical_3.tga"
+	color1 = rgb{ 165 42 42 }
+	color2 = rgb{ 240 235 220 }
+	color3 = rgb{ 0 105 70 }
+
+	colored_emblem = {
+		texture = "ce_shield_old.dds"
+		color1 = "gold"
+		color2 = "white"
+		instance = { scale = { 0.75 0.75 } position = { 0.5 0.55 } }
+	}
+	colored_emblem = {
+		texture = "ce_eagle.dds"
+		color1 = "black"
+		instance = { scale = { 0.55 0.55 } position = { 0.5 0.52 } }
+	}
+	colored_emblem = {
+		texture = "ce_crown.dds"
+		color1 = "gold"
+		color2 = "gold"
+		instance = { scale = { 0.25 0.25 } position = { 0.5 0.23 } }
+	}
+}

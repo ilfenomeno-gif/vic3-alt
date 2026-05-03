@@ -1,0 +1,9 @@
+# Company type custom Altavilla (template)
+altavilla_agroexport = {
+    icon = "gfx/interface/icons/company_types/company_agriculture.dds"
+    description = "Compagnia agricola esportatrice altavillese."
+    effects = {
+        building_output_citrus_add = 10
+        country_trade_route_capacity_add = 2
+    }
+}

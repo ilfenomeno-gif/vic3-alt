@@ -1,0 +1,5 @@
+# Journal entry group avanzato Altavilla (template)
+je_group_altavilla_industrial = {
+    icon = "gfx/interface/icons/event_icons/event_industry.dds"
+    color = { 100 100 255 }
+}

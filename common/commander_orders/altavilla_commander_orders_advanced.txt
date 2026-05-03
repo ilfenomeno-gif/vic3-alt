@@ -1,0 +1,9 @@
+# Commander order avanzato Altavilla (template)
+altavilla_defensive_stand = {
+    icon = "gfx/interface/icons/commander_orders/order_defend.dds"
+    description = "Ordine difensivo speciale Altavilla."
+    effects = {
+        unit_defense_mult = 0.12
+        unit_morale_loss_mult = -0.04
+    }
+}

@@ -1,0 +1,11 @@
+# Formazione paese custom Altavilla
+altavilla_unification = {
+    required_states = { STATE_TUSCANY STATE_CAMPANIA STATE_SICILY }
+    effect = {
+        change_tag = AVE
+        add_modifier = { name = altavilla_unified_crown_modifier days = 1825 }
+    }
+    ai_chance = {
+        base = 20
+    }
+}

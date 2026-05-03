@@ -1,0 +1,6 @@
+# Static modifier avanzato Altavilla (template)
+altavilla_population_boom = {
+    state_birth_rate_mult = 0.15
+    state_migration_pull_mult = 0.10
+    country_prestige_add = 10
+}

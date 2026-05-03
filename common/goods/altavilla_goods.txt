@@ -1,0 +1,6 @@
+# Esempio bene custom Altavilla
+altavilla_citrus = {
+    base_price = 35
+    category = luxury
+    texture = "gfx/interface/icons/goods_icons/goods_citrus.dds"
+}

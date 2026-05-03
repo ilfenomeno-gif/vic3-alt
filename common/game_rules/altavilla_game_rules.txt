@@ -1,0 +1,14 @@
+# Game rule custom Altavilla (template)
+altavilla_historical_mode = {
+    icon = "gfx/interface/icons/game_rules/rule_history.dds"
+    description = "Modalità storica Altavilla."
+    default = yes
+    options = {
+        historical = {
+            description = "Segui la storia reale."
+        }
+        alternate = {
+            description = "Percorso alternativo Altavilla."
+        }
+    }
+}

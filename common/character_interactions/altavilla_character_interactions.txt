@@ -1,0 +1,9 @@
+# Character interaction custom Altavilla (template)
+altavilla_grant_title = {
+	icon = "gfx/interface/icons/character_interactions/interaction_grant_title.dds"
+	description = "Conferisci un titolo nobiliare altavillese."
+	effect = {
+		add_modifier = { name = altavilla_unified_crown_modifier days = 365 }
+	}
+}
+# Placeholder: copia e adatta character interactions da mod di riferimento se necessario

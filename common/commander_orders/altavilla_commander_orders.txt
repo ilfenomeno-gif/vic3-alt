@@ -1,0 +1,9 @@
+# Commander order custom Altavilla (template)
+altavilla_crusader_charge = {
+	icon = "gfx/interface/icons/commander_orders/order_charge.dds"
+	description = "Ordine speciale: carica crociata altavillese."
+	effects = {
+		unit_attack_mult = 0.10
+		unit_morale_damage_mult = 0.05
+	}
+}

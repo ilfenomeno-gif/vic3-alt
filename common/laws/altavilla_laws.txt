@@ -1,0 +1,14 @@
+# Esempio legge custom Altavilla
+altavilla_agrarian_reform = {
+    law_group = law_group_economy
+    progressiveness = 0.3
+    modifiers = {
+        pop_happiness = 0.05
+    }
+    on_enact = {
+        add_modifier = { name = altavilla_agrarian_reform_bonus days = 1825 }
+    }
+    on_revoke = {
+        remove_modifier = altavilla_agrarian_reform_bonus
+    }
+}

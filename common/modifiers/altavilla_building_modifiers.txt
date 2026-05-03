@@ -1,0 +1,5 @@
+# Modificatore per edificio agrumicolo
+altavilla_citrus_plantation_bonus = {
+    building_output_citrus_add = 5
+    building_throughput_mult = 0.05
+}
