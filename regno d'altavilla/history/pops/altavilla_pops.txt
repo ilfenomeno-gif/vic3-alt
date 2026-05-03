@@ -1,1 +1,0 @@
-# Popolazioni altavillesi: inserire blocchi vanilla da history/pops/italy.txt e cambiare la cultura in altavillese nelle province desiderate (es. Palermo, Napoli, Firenze).

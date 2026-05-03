@@ -1,6 +1,0 @@
-
-altavilla_special_buildings = {
-	icon = "gfx/interface/icons/building_groups/building_group_special.dds"
-	description = "Edifici Speciali Altavilla"
-	buildings = { }
-}

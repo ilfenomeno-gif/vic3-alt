@@ -1,9 +1,0 @@
-altavilla_debug_button = {
-	name = "altavilla_debug_button"
-	desc = "Debug: Attiva evento catena unificazione"
-	visible = { always = yes }
-	possible = { always = yes }
-	effect = {
-		trigger_event = { id = altavilla_unification_chain.1 }
-	}
-}
